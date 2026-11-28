@@ -4,7 +4,7 @@ Personal data-analysis project on a public dataset. Built with SQL (SQLite), Pyt
 
 ## Dataset
 
-[Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail) from the UCI Machine Learning Repository: real transactions from a UK-based online gift retailer, 1 Dec 2010 - 9 Dec 2011.
+[Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail) from the UCI Machine Learning Repository: real transactions from a UK-based online gift retailer, 1 Dec 2010 - 9 Dec 2011. The original workbook is included in this repo as `Online Retail.xlsx` (23 MB, unchanged from the UCI download).
 
 - 541,909 raw rows, 524,878 after cleaning
 - Cleaning: removed cancellations (invoices starting with "C"), non-positive quantities/prices, duplicates, and rows without a product description
